@@ -1,0 +1,18 @@
+2026-08-08 21:27:33.569 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:27:43.979 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:27:48.941 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:27:53.737 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:27:58.506 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:07.367 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:10.880 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:15.062 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:25.162 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:30.096 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:31.959 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:34.840 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:39.696 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:41.534 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:43.641 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:28:49.242 | ERROR    | src.stt.whisper_engine:listen:142 | STT Error: recognition connection failed: [Errno 11001] getaddrinfo failed
+2026-08-08 21:37:28.475 | ERROR    | src.tts.edge_tts_engine:_get_voices_async:78 | Error listing voices: 503, message='Service Unavailable', url='https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list?trustedclienttoken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&Sec-MS-GEC=DF662545E6007ACD35E34E218AAC3F303CEED1B3CC663F3265CEAE50D644F903&Sec-MS-GEC-Version=1-143.0.3650.75'
+2026-08-08 22:34:46.907 | ERROR    | src.tts.edge_tts_engine:_synthesize_async:108 | Synthesis error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x0000013F43C2F6C0> [getaddrinfo failed]
